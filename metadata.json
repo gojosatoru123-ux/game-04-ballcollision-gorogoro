@@ -1,0 +1,5 @@
+{
+  "name": "BallCollision",
+  "description": "A minimalist, physics-based web game. Pulse through an ethereal world, avoid dynamic hazards, collect light fragments, and ascend through 30 levels.",
+  "requestFramePermissions": []
+}
